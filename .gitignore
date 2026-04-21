@@ -1,0 +1,24 @@
+.DS_Store
+*.log
+
+# JavaScript / TypeScript
+javascript/node_modules/
+javascript/dist/
+
+# Python
+python/.venv/
+python/dist/
+python/*.egg-info/
+python/.pytest_cache/
+python/__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# PHP
+php/vendor/
+
+# Rust
+rust/target/
+
+# Go
+go/*.exe

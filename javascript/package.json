@@ -1,0 +1,36 @@
+{
+  "name": "openwhistle",
+  "version": "0.1.0",
+  "description": "Official OpenWhistle REST API client (JavaScript / TypeScript)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RemiPelloux/openwhistle-sdks.git",
+    "directory": "javascript"
+  },
+  "homepage": "https://openwhistle.pro",
+  "bugs": {
+    "url": "https://github.com/RemiPelloux/openwhistle-sdks/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "~5.6.0"
+  },
+  "keywords": ["openwhistle", "api", "transcription", "agents"]
+}
