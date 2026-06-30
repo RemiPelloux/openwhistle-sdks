@@ -1,0 +1,25 @@
+---
+description: openwhistle-sdks — project commands and OpenOS context
+alwaysApply: true
+---
+
+# openwhistle-sdks
+
+Part of the **OpenOS** ecosystem. Parent: `OpenOS/README.md`.
+
+| Stack | multi |
+|-------|----------|
+
+## Commands
+
+| Step | Command |
+|------|---------|
+| Quality gate | `bash scripts/check-quality.sh` |
+| Type-check | `skip` |
+| Test | `skip` |
+| Build | `skip` |
+| Enable hooks | `bash scripts/setup-hooks.sh` |
+
+## OpenOS integration
+
+When this app emits events or exposes MCP, follow `OpenOS/.cursor/rules/openos-integration.mdc`.

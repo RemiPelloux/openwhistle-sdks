@@ -1,0 +1,3 @@
+#!/usr/bin/env sh
+ROOT="$(git rev-parse --show-toplevel)"
+bash "$ROOT/scripts/check-quality.sh" || exit 1
